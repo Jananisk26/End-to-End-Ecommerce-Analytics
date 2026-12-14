@@ -98,3 +98,39 @@ Performed SQL analysis using:
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, from raw dataset preparation and exploratory analysis to relational database management and SQL-based business analysis.
+
+## Repository Structure
+
+```text
+End-to-End-Ecommerce-Analytics/
+│
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── .gitignore
+│
+├── notebooks/
+│   └── End_to_End_E_Commerce_Analytics_Platform.ipynb
+│
+├── sql/
+│   └── ecommerce_analysis.sql
+│
+├── visualizations/
+│
+└── reports/
+    └── business_insights.md
+```
+
+## How to Run
+
+1. Clone this repository.
+2. Install the required Python libraries:
+
+   `pip install -r requirements.txt`
+
+3. Open the Jupyter Notebook in Google Colab or Jupyter Notebook.
+4. Download the Olist dataset from Kaggle.
+5. Update the dataset file paths in the notebook before running the analysis.
+6. Use PostgreSQL to execute the SQL queries.
+
+
